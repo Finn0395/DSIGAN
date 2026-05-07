@@ -1,0 +1,16 @@
+# Core Framework
+torch>=1.10.0
+torchvision
+
+# Data Processing & Remote Sensing
+numpy
+scipy
+opencv-python
+GDAL
+Pillow
+
+# Visualization
+matplotlib
+
+# Progress bar (optional, recommended for scientific scripts)
+tqdm
